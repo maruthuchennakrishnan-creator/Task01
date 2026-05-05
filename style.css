@@ -1,0 +1,187 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+/* NAVBAR */
+header {
+  background: #0f172a;
+  color: white;
+  padding: 15px 40px;
+}
+
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+nav ul {
+  display: flex;
+  list-style: none;
+}
+
+nav li {
+  margin-left: 20px;
+  position: relative;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+}
+
+/* DROPDOWN */
+.dropdown-menu {
+  display: none;
+  position: absolute;
+  top: 30px;
+  background: #1e293b;
+}
+
+.dropdown:hover .dropdown-menu {
+  display: block;
+}
+
+/* HERO */
+.hero {
+  height: 90vh;
+  background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)),
+  url('https://images.unsplash.com/photo-1467269204594-9661b134dd2b');
+  background-size: cover;
+  color: white;
+  display: flex;
+  align-items: center;
+  padding-left: 50px;
+}
+
+.hero h1 {
+  font-size: 50px;
+}
+
+/* ABOUT */
+.about-container {
+  display: flex;
+  gap: 30px;
+  align-items: center;
+  padding: 50px;
+}
+
+.about img {
+  width: 400px;
+  border-radius: 10px;
+}
+
+/* CARDS */
+.cards {
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+  padding: 20px;
+}
+
+.card {
+  background: white;
+  padding: 25px;
+  border-radius: 10px;
+  box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-10px);
+}
+
+/* FORM */
+form {
+  display: flex;
+  gap: 10px;
+  justify-content: center;
+  padding: 20px;
+}
+
+input, textarea {
+  padding: 10px;
+}
+
+/* FOOTER */
+footer {
+  background: #0f172a;
+  color: white;
+  text-align: center;
+  padding: 20px;
+}
+
+/* MOBILE */
+.hamburger {
+  display: none;
+}
+
+@media(max-width:768px){
+
+  .hamburger {
+    display: block;
+  }
+
+  #menu {
+    position: fixed;
+    right: -100%;
+    top: 0;
+    background: #0f172a;
+    height: 100%;
+    width: 70%;
+    flex-direction: column;
+    transition: 0.3s;
+  }
+
+  #menu.active {
+    right: 0;
+  }
+
+  .about-container {
+    flex-direction: column;
+  }
+
+  .cards {
+    flex-direction: column;
+  }
+
+  form {
+    flex-direction: column;
+  }
+}
+
+.color{
+    background-color: #1e293b;
+    color: white;
+    height: 100vh;
+}
+
+h1{
+    text-align: center;
+    margin: 20px;
+   
+}
+
+p{
+    margin: 100px;
+   
+
+}
+
+.footer{
+    text-align: center;
+}
+
+ul{
+    margin: 100px;
+    
+}
+
+ul li{
+    font-size: 30px;
+justify-content: center;
+}

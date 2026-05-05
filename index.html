@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CorpX</title>
+
+<link rel="stylesheet" href="style.css">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;600&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<header>
+  <nav>
+    <h2 class="logo">CorpX</h2>
+
+    <div class="hamburger" onclick="toggleMenu()">☰</div>
+
+    <ul id="menu">
+      <li><a href="index.html">Home</a></li>
+
+      <li class="dropdown">
+        <a href="#">Company ▾</a>
+        <ul class="dropdown-menu">
+          <li><a href="about.html">About</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </li>
+    </ul>
+  </nav>
+</header>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-content">
+    <h1>Welcome to Corporate Solutions</h1>
+    <p>We build modern, scalable business solutions.</p>
+    <button onclick="goPage('services.html')">Explore Services</button>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section class="about section">
+  <div class="about-container">
+    <img src="https://images.unsplash.com/photo-1497366216548-37526070297c" alt="">
+    <div>
+      <h3>ABOUT US</h3>
+      <h2>We Are Here to Build Your Dream</h2>
+      <p>We are a leading company delivering IT solutions worldwide.</p>
+      <button onclick="goPage('about.html')">Learn More</button>
+    </div>
+  </div>
+</section>
+
+<!-- SERVICES -->
+<section class="section">
+  <h3 class="small-title">SERVICES</h3>
+  <h2>Our Services</h2>
+
+  <div class="cards">
+    <div class="card" onclick="goPage('services.html')">
+      <h4>Web Development</h4>
+      <p>Modern responsive websites</p>
+    </div>
+
+    <div class="card" onclick="goPage('services.html')">
+      <h4>App Development</h4>
+      <p>Android & iOS apps</p>
+    </div>
+
+    <div class="card" onclick="goPage('services.html')">
+      <h4>Cloud Solutions</h4>
+      <p>Secure cloud systems</p>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section class="section">
+  <h3 class="small-title">CONTACT US</h3>
+  <h2>Get In Touch</h2>
+
+  <form id="form">
+    <input type="text" id="name" placeholder="Name">
+    <input type="email" id="email" placeholder="Email">
+    <textarea id="msg" placeholder="Message"></textarea>
+    <button type="submit">Send Message</button>
+  </form>
+</section>
+
+<footer>
+  <p>© 2026 CorpX. All rights reserved.</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
